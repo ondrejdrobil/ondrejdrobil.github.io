@@ -27,7 +27,7 @@ My research interests lie in experimental and computational psycholinguistics. I
 ---
 ## Publications
 
-* **Drobil, O.**, Ramscar, M. & Chromý, J. (under review). Structural Order and Memory Encoding: A Recall Advantage for Postnominal Modifiers. Available as preprint: https://osf.io/preprints/psyarxiv/caqdy_v1
+* **Drobil, O.**, Ramscar, M. & Chromý, J. (under review). Structural Order and Memory Encoding: A Recall Advantage for Postnominal Modifiers. Available as preprint: [https://osf.io/preprints/psyarxiv/caqdy_v1)
 * Milička, J., Marklová, A., **Drobil, O.**, & Pospíšilová, E. (2025). Learning to detect AI texts and learning the limits. *PLOS ONE*, *20*(10), e0333007. [https://doi.org/10.1371/journal.pone.0333007](https://doi.org/10.1371/journal.pone.0333007)
 * Milička, J., Marklová, A., VanSlambrouck, K., Pospíšilová, E., Šimsová, J., Harvan, S., & **Drobil, O.** (2024). Large language models are able to downplay their cognitive abilities to fit the persona they simulate. *PLOS ONE*, *19*(3), e0298522. [https://doi.org/10.1371/journal.pone.0298522](https://doi.org/10.1371/journal.pone.0298522)
 * Cvrček, V., **Drobil, O.**, Dittrichová, A., & Arłukowicz, A. (2024). Ach, ty zatracené neutra: realizace shody v plurálu [Oh, those damn neuters: The realization of plural agreement with neuter nouns]. *Naše řeč*, *107*(1), 3–20.
