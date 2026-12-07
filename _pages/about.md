@@ -37,4 +37,9 @@ My research interests lie in experimental and computational psycholinguistics. I
 ---
 
 ## Teaching
-* SS 2026: Research colloquium: Experimental and computational psycholinguistics (co-organized by Titus von der Malsburg, Candy Adusei and Qibi Wang)
+### Current
+* WS 2026/2027: Research colloquium: Experimental and computational psycholinguistics (co-organized by Titus von der Malsburg, Qibi Wang and Mohammed Said)
+
+### In preperation
+* SS 2027: Processing and visualization of quantitative data
+* SS 2027: Research colloquium: Experimental and computational psycholinguistics (co-organized by Titus von der Malsburg, Qibi Wang and Mohammed Said)
